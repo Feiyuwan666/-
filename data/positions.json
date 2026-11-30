@@ -1,14 +1,14 @@
 {
-  "updated_at": "11-25 09:40",
+  "updated_at": "11-30 14:59",
   "settings": {
     "target": 10,
     "stop": 1
   },
   "positions": [
     {
-      "code": "sz002936",
-      "name": "郑州银行",
-      "buyPrice": 1.76,
+      "code": "sz002219",
+      "name": "新里程",
+      "buyPrice": 2,
       "shares": 300,
       "status": "holding"
     }
