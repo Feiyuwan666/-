@@ -1,16 +1,8 @@
 {
-  "updated_at": "11-30 14:59",
+  "updated_at": "12-02 10:14",
   "settings": {
     "target": 10,
     "stop": 1
   },
-  "positions": [
-    {
-      "code": "sz002219",
-      "name": "新里程",
-      "buyPrice": 2,
-      "shares": 300,
-      "status": "holding"
-    }
-  ]
+  "positions": []
 }
