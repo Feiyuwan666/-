@@ -1,16 +1,8 @@
 {
-  "updated_at": "12-23 10:48",
+  "updated_at": "12-24 10:25",
   "settings": {
     "target": 10,
     "stop": 2
   },
-  "positions": [
-    {
-      "code": "sh600157",
-      "name": "永泰能源",
-      "buyPrice": 1.25,
-      "shares": 400,
-      "status": "holding"
-    }
-  ]
+  "positions": []
 }
